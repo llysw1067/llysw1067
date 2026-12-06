@@ -14,7 +14,7 @@ llysw1067@gmail.com/llysw1067@163.com[private]
 - 🌱 I’m currently learning:  
   1.Science research:QM,statistical&Thermal physics,computational physics,photonic crystals,COMSOL  
   2.AI&Development:github,py.for ML&AI  
-  3.Creativity:music,Chinese&international chess♟️,French  
+  3.Creativity:music,Chinese&international chess♟️,French，Korean
 - 👯 I’m looking to collaborate on:  
   1.Science research:AI4S&S4AI  
   2.AI&Development:audio-visual software/hardware to assist the disabled  

@@ -3,7 +3,10 @@ WHU'24(junior year),majored in Physics,and interested in music,literature,AI&AI4
 "Stay hungry,stay foolish,stay true."
 Learning to be a entrepreneur&developer besides being a science professional.
 Always willing to meet new friends with same goal&different views!
-
+contacts:
+2024302022013@whu.edu.cn[school]
+llysw1067@gmail.com/llysw1067@163.com[private]
+Detailed career info: check https://llysw1067.github.io/ (to be updated)
 ## Here are some details about me--
 - 🔭 I’m currently working on:
   COMSOL modeling for photonic crystals
@@ -19,9 +22,7 @@ Always willing to meet new friends with same goal&different views!
   (to be updated)
   hardware design for audio-visual
 - 💬 Ask me about fun physics,music&culture.
-- 📫 How to reach me: 
-  2024302022013@whu.edu.cn(school)
-  llysw1067@gmail.com/llysw1067@163.com(private)
-  Detailed career info: check llysw1067.github.io
+
+  
 
 
